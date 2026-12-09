@@ -10,11 +10,11 @@ jobs:
     strategy:
       matrix:
         runner:
-          - macos-latest
+          - macos-26-intel
         ocaml-compiler:
           - 5.5.2
     name: >-
-      OCaml ${{ matrix.ocaml-compiler }}, macOS arm64
+      OCaml ${{ matrix.ocaml-compiler }}, macOS
     runs-on: ${{ matrix.runner }}
     steps:
     - uses: actions/checkout@v7
